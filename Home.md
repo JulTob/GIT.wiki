@@ -1,3 +1,47 @@
+# What is Git?
+[Git](https://git-scm.com/) is a Version Control System (VCS).   
+Version control is a system that records changes to files over time.   
+* Can work offline.
+* Free & open
+* Collaborating with others is easy!
+* Branching is easy!
+* Branching is fast!
+* Merging is easy!
+* Git is fast.
+* Git is flexible.
+
+Git is a free and open source distributed version control system. The Git feature that really makes it stand apart from nearly every other SCM out there is its branching model.
+
+
+# GitHub?
+**GitHub** is a code hosting platform for version control and collaboration.  
+ Is a web based Git repository. It provides a free and easy place to use Git, the cloud to store your code in, and it allows you to interact with other developers on Open Source projects.
+
+
+
+Git allows and encourages you to have multiple local branches that can be entirely independent of each other.   
+The creation, merging, and deletion of those lines of development takes seconds.
+
+This means that you can do things like:
+
+* **Frictionless Context Switching**. Create a branch to try out an idea, commit a few times, switch back to where you branched from, apply a patch, switch back to where you are experimenting, and merge it in.
+* **Role-Based Codelines**. Have a branch that always contains only what goes to production, another that you merge work into for testing, and several smaller ones for day to day work.
+* **Feature Based Workflow**. Create new branches for each new feature you're working on so you can seamlessly switch back and forth between them, then delete each branch when that feature gets merged into your main line.
+* **Disposable Experimentation**. Create a branch to experiment in, realize it's not going to work, and just delete it - abandoning the work—with nobody else ever seeing it (even if you've pushed other branches in the meantime).
+
+Notably, when you push to a remote repository, you do not have to push all of your branches. You can choose to share just one of your branches, a few of them, or all of them. This tends to free people to try new ideas without worrying about having to plan how and when they are going to merge it in or share it with others.
+
+There are ways to accomplish some of this with other systems, but the work involved is much more difficult and error-prone. Git makes this process incredibly easy and it changes the way most developers work when they learn it.
+
+### What is version control?
+Version control is a system that helps developers track and manage changes to a software projects code. As projects grow, the need for version control becomes vital — especially in a collaborative project. We can work safely by using whats known as **branching** and **merging**.
+
+**Branching** allows us to duplicate our source code (aka ‘the repository’), so we can safely make changes without affecting the entire project. Once the changes have been reviewed and approval is agreed upon, we merge our branch into the master to update our official code. If any bugs are identified— we have the option to revert back to our original code, as our changes have been tracked.
+
+
+
+
+
 # GIT config
 Sets configuration values for your user name, email, gpg key, preferred diff algorithm, file formats and more.
 ```SHELL
