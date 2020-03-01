@@ -64,6 +64,8 @@ git config --global user.email “user@domain.com”
 ```
 
 # GIT init
+Create an empty Git repository. The Git repository's settings, stored information, and more is stored in a directory (a folder) named “.git”.
+
 Initializes a git repository – creates the initial .git directory in a new or in an existing project.
 
 ```SHELL
